@@ -40,8 +40,8 @@ describe("Footer", () => {
 
             // 3. Check security attributes
             expect(linkElement).toHaveAttribute("target", "_blank");
-            // The component uses rel="noreferer, noopener" which is correctly checked below:
-            expect(linkElement).toHaveAttribute("rel", "noreferer, noopener");
+            // The component uses rel="noopener noreferrer" checked below:
+            expect(linkElement).toHaveAttribute("rel", "noopener noreferrer");
         });
     });
 });

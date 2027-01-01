@@ -47,7 +47,7 @@ export const Footer: FC = () => {
                                 <a href={item.href}
                                    target="_blank"
                                    aria-label={`${item.name} link`}
-                                   rel="noreferer, noopener">
+                                   rel="noopener noreferrer">
                                     <item.icon/>
                                 </a>
                             </li>
