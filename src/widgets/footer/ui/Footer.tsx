@@ -3,6 +3,7 @@ import type {FC, ForwardRefExoticComponent} from "react";
 import {GlobalOutlined, LinkedinFilled, GithubOutlined, XOutlined} from "@ant-design/icons";
 import {type AntdIconProps} from "@ant-design/icons/es/components/AntdIcon";
 
+import {CurrentYear} from "./CurrentYear";
 import styles from "./Footer.module.scss";
 
 interface SocialMedia {
@@ -56,7 +57,7 @@ export const Footer: FC = () => {
             </div>
             <div className={`${styles.footerRow} ${styles.footerRow2}`}>
                 <Link href="/privacy-policy">Privacy Policy</Link>
-                <span>© {new Date().getFullYear()}</span>
+                <span>© <CurrentYear serverYear={new Date().getFullYear()}/></span>
                 <span>Version {process.env.NEXT_PUBLIC_APP_VERSION}</span>
             </div>
         </footer>
